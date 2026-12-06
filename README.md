@@ -4,6 +4,8 @@ Die UserApp-IDE ist eine deutschsprachige Entwicklungsumgebung für **UserApps a
 
 Sie läuft als Desktop-Anwendung (Windows) und enthält Editor, Emulator, KI-Assistent, Git-Quellcodeverwaltung und Deploy.
 
+![Hauptansicht der UserApp-IDE](images/hauptansicht.png)
+
 ## Download
 
 Das Installationsprogramm (`.exe`) findest du auf der [Releases-Seite](https://github.com/inflames2k/K-UserApp-IDE/releases).
